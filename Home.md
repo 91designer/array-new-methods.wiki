@@ -1,3 +1,3 @@
 Welcome to the array-new-methods wiki!
-let # newArray = _**Array.prototype.filter()**_ : had l Method katpassi liha function o l **function **katâssi liha **argument **li kaymatal l element li ghatnafad 3lih l ikhtibar , l ikhtibar kayji mn wra **return **momkin tkhtabr **_type l value l index ..etc _**
+let # newArray = _**Array.prototype.filter()**_ : had l Method katpassi liha function o l **function **katâssi liha **argument **li kaymatal l element li ghatnafad 3lih l ikhtibar , l ikhtibar kayji mn wra **return **momkin tkhtabr **type l value l index ..etc **
 ila kan l ikhtibar s7i7 ya3ni true had l element ghatdaf l newArray ola kan khata2 kaythmal had l element o makaydafch l newArray
